@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+pyLDAvis
+pprint
+fuzzywuzzy
+seaborn
+gensim
+wordcloud
+nltk
