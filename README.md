@@ -68,6 +68,5 @@ This needs a local PostgreSQL server with a `clinicalrecall` database. Connectio
 
 - No written summary of findings yet; conclusions live only in notebook comments.
 - `requirements.txt` omits `psycopg`, `openpyxl` and Jupyter, and lists the stdlib `pprint`.
-- Database credentials are hardcoded in `db_init.py`; they should move to environment variables.
 - The notebook does not use the PostgreSQL table; the DB load is a separate step.
 - No tests.
